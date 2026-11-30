@@ -98,11 +98,6 @@ export const contactFaqs = {
         "No. Tell us what you are trying to improve and what is happening now. We make no channel recommendation before we understand the problem; the first conversation is there to find where the strongest opportunity sits."
     },
     {
-      question: "What is worth including in the enquiry?",
-      answer:
-        "The objective, who you need to reach, what is happening now and what you have already tried, as far as you know them. Company, website and focus can be left blank. We would rather ask than have you guess."
-    },
-    {
       question: "Can you work alongside our in-house team?",
       answer:
         "Yes. We can add specialists who work alongside your team, fill capability gaps and take responsibility for agreed areas of marketing and communications. Specialist services can also be scoped individually where focused delivery is all that is required."
